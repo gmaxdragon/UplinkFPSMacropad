@@ -4,3 +4,7 @@ This is a massive PCB and cadded thing I have made as a one-handed keyboard for 
 <img width="876" height="692" alt="droppadpcb" src="https://github.com/user-attachments/assets/51b1839a-fcb9-4454-b057-a317c6ba5f06" />
 
 <img width="1255" height="492" alt="droppadsch" src="https://github.com/user-attachments/assets/85a2137b-7ca2-4099-bba0-1d25c62691a1" />
+
+<img width="582" height="557" alt="droppadduringcad" src="https://github.com/user-attachments/assets/fa528439-2d72-4c2f-811f-e84e3f3f2df5" />
+
+<img width="1146" height="657" alt="droppadcad" src="https://github.com/user-attachments/assets/ee4c29c2-1b1d-4be5-953a-98728d893503" />
