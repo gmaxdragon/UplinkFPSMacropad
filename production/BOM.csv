@@ -1,0 +1,18 @@
+Part,Quantity,Reference,Source
+DropLab PCB 99 x 99 mm 2-layer 1.6 mm,1,DropPad-Side,PCB fabrication
+Seeed Studio XIAO RP2040 original,1,U1,Hackpad kit
+MX style switch,16,SW1-SW16,Hackpad kit
+DSA 1u keycap,16,SW1-SW16,Hackpad kit
+1N4148 axial diode,20,D1-D20,Hackpad kit
+EC11E encoder with push switch,2,E1-E2,Hackpad kit
+SK6812 MINI-E reverse mount,8,D21-D28,Hackpad kit
+0.91 inch 128x32 I2C OLED GND VCC SCL SDA,1,J1,Hackpad kit
+1x04 vertical female socket 2.54 mm,1,J1,Self-sourced
+1x05 vertical female socket 2.54 mm,1,J2,Self-sourced
+Dual-axis joystick with push switch compatible with 3.3 V,1,J2,Own module
+Insulated fine jumper wire for optional GP17 RGB connection,1,TP1,Self-sourced
+Zip ties for joystick,As needed,J2,Self-sourced
+Printed case with wrist rest,1,droplabcase.stl,3D print
+Printed cover,1,droplabcover.stl,3D print
+Printed encoder knobs,2,encoderinserts.stl (one pair),3D print
+M3 x 16 mm screws,4,H1-H4,Kit hardware - check length and pilot hole fit before use
