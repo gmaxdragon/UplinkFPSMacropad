@@ -13,6 +13,6 @@ Dual-axis joystick with push switch compatible with 3.3 V,1,J2,Own module
 Insulated fine jumper wire for optional GP17 RGB connection,1,TP1,Self-sourced
 Zip ties for joystick,As needed,J2,Self-sourced
 Printed case with wrist rest,1,droplabcase.stl,3D print
-Printed cover,1,droplabcover.stl,3D print
+Printed cover,1,droplabcoverreal.stl (I didn't add it so check it in the cad folder),3D print
 Printed encoder knobs,2,encoderinserts.stl (one pair),3D print
-M3 x 16 mm screws,4,H1-H4,Kit hardware - check length and pilot hole fit before use
+M3 x 16 mm screws,4,H1-H4,Kit hardware
